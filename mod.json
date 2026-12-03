@@ -1,0 +1,94 @@
+{
+    "geode": "6.0.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "custom.timing-assist-240",
+    "name": "240 FPS Timing Assist",
+    "version": "v2.1.0",
+    "developer": "Custom Mod",
+    "description": "Pure 240 FPS timing assist (no noclip, no HUD counter): buffers early clicks and early releases onto the exact landing or orb frame, plus adjustable ledge grace.",
+    "tags": [
+        "gameplay",
+        "utility"
+    ],
+    "settings": {
+        "general-title": {
+            "type": "title",
+            "name": "Timing Assist (240 FPS)"
+        },
+        "enabled": {
+            "type": "bool",
+            "name": "Enable Timing Assist",
+            "description": "Turn 240 FPS timing assist on or off.",
+            "default": true
+        },
+        "forgiveness-frames": {
+            "type": "int",
+            "name": "Assist Window (240 FPS Frames)",
+            "description": "How many 240 FPS frames early (for landing/orb clicks) or late (for ledge jumps) your input is assisted (1 frame = 4.17 ms, 12 frames = 50 ms).",
+            "default": 12,
+            "min": 0,
+            "max": 60,
+            "enable-if": "enabled",
+            "control": {
+                "arrows": true,
+                "arrow-step": 1,
+                "big-arrows": true,
+                "big-arrow-step": 5,
+                "slider": true,
+                "slider-step": 1,
+                "input": true
+            }
+        },
+        "smart-buffer": {
+            "type": "bool",
+            "name": "Early-Click & Early-Release Buffer",
+            "description": "If you click and even let go early before touching the ground or an orb, fire the jump on the exact frame you make contact while keeping your tap length. Zero delay when you click on time.",
+            "default": true,
+            "enable-if": "enabled"
+        },
+        "coyote-grace": {
+            "type": "bool",
+            "name": "Ledge Grace (Coyote Time)",
+            "description": "Still lets you jump if you click slightly late right after sliding off a platform edge.",
+            "default": true,
+            "enable-if": "enabled"
+        },
+        "keybinds-title": {
+            "type": "title",
+            "name": "Keybinds"
+        },
+        "keybind-open-menu": {
+            "type": "keybind",
+            "name": "Open Timing Menu",
+            "description": "Open the 240 FPS Timing Assist menu anytime to adjust your frame window.",
+            "default": "F9",
+            "category": "gameplay"
+        },
+        "keybind-toggle": {
+            "type": "keybind",
+            "name": "Toggle Timing Assist",
+            "description": "Quickly turn Timing Assist ON or OFF.",
+            "default": "F6",
+            "category": "gameplay"
+        },
+        "keybind-decrease": {
+            "type": "keybind",
+            "name": "Decrease Window (-1 Frame)",
+            "description": "Subtract 1 frame (4.17 ms at 240 FPS) from the assist window.",
+            "default": "F7",
+            "category": "gameplay"
+        },
+        "keybind-increase": {
+            "type": "keybind",
+            "name": "Increase Window (+1 Frame)",
+            "description": "Add 1 frame (4.17 ms at 240 FPS) to the assist window.",
+            "default": "F8",
+            "category": "gameplay"
+        }
+    }
+}
